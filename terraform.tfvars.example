@@ -1,0 +1,7 @@
+region     = "eu-north-1"
+key_name   = "techcorp"
+my_ip      = "102.90.97.210/32"
+
+web_instance_type     = "t3.micro"
+bastion_instance_type = "t3.micro"
+db_instance_type      = "t3.small"
